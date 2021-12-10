@@ -23,4 +23,4 @@
 * [Указатели](https://github.com/SU-Inf-Group4/Tasks-and-Theory/wiki/%D0%A3%D0%BA%D0%B0%D0%B7%D0%B0%D1%82%D0%B5%D0%BB%D0%B8)
 
 ## Седмица 09:
-* [Символни низове]()
+* [Символни низове](https://github.com/SU-Inf-Group4/Tasks-and-Theory/wiki/%D0%A1%D0%B8%D0%BC%D0%B2%D0%BE%D0%BB%D0%BD%D0%B8-%D0%BD%D0%B8%D0%B7%D0%BE%D0%B2%D0%B5)
