@@ -32,4 +32,4 @@
 * [Рекурсия](https://github.com/SU-Inf-Group4/Tasks-and-Theory/wiki/%D0%A0%D0%B5%D0%BA%D1%83%D1%80%D1%81%D0%B8%D1%8F)
 
 ## Седмица 13
-* [Структури]()
+* [Структури](https://github.com/SU-Inf-Group4/Tasks-and-Theory/wiki/%D0%A1%D1%82%D1%80%D1%83%D0%BA%D1%82%D1%83%D1%80%D0%B8)
